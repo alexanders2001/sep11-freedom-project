@@ -9,4 +9,8 @@ k.add([
 	k.sprite("bean"),
 ])
 
+const left = keyIsDown('left')
+const right = keyIsDown('right')
+const up = keyIsDown('up')
+const down = keyIsDown('down')
 k.onClick(() => k.addKaboom(k.mousePos()))
