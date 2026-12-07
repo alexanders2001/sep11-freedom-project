@@ -10,7 +10,7 @@
 * Text
 
 ### 11/30/26:
-* 
+* i imported the kaboom files into my codespace. this can help me save my progress on my code and not need to use the playground anymore
 
 
 <!-- 
